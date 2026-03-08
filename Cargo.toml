@@ -1,0 +1,12 @@
+[package]
+name = "cli-password-generator"
+version = "0.1.0"
+edition = "2021"
+description = "A fast CLI password generator built with Rust"
+authors = ["Roseanne Park"]
+license = "MIT"
+
+[dependencies]
+rand = "0.8"
+clap = { version = "4", features = ["derive"] }
+colored = "2"
